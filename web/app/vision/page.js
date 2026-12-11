@@ -320,6 +320,7 @@ function VisionNavbar() {
       <nav className="hidden md:flex items-center gap-8 text-[11px] font-medium tracking-[0.2em] uppercase text-zinc-300 pointer-events-auto backdrop-blur-md px-5 py-2 rounded-full bg-black/25 border border-white/10 mr-28 sm:mr-32">
         <Link href="/" className="hover:text-white transition-colors">Home</Link>
         <span className="text-amber-300 border-b border-amber-400 pb-0.5 font-semibold">Vision</span>
+        <Link href="/research" className="hover:text-white transition-colors">Research</Link>
         <Link href="/architecture" className="hover:text-white transition-colors">Architecture</Link>
         <Link href="/control-center" className="hover:text-white transition-colors">Control Center</Link>
         <Link href="/registration" className="hover:text-white transition-colors">Registration</Link>

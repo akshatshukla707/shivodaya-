@@ -527,6 +527,7 @@ export default function ShivodayaLanding() {
         
         <div className="hidden lg:flex items-center gap-7 text-[11px] font-bold tracking-widest uppercase text-white">
           <Link href="/vision" className="text-zinc-300 hover:text-cyan-400 transition-colors">Vision</Link>
+          <Link href="/research" className="text-zinc-300 hover:text-cyan-400 transition-colors">Research</Link>
           <Link href="/architecture" className="text-zinc-300 hover:text-cyan-400 transition-colors">Architecture</Link>
           <Link href="/control-center" className="text-zinc-300 hover:text-cyan-400 transition-colors">Control Center</Link>
           <Link href="/registration" className="text-zinc-300 hover:text-cyan-400 transition-colors">Registration</Link>
@@ -572,6 +573,9 @@ export default function ShivodayaLanding() {
             <p className="text-xs sm:text-sm md:text-base font-light tracking-[0.22em] text-zinc-300 uppercase drop-shadow-[0_2px_10px_rgba(0,0,0,0.95)] leading-relaxed">
               Severing Humanity's Earth-Dependency in Deep Space.
             </p>
+            <Link href="/research" className="mt-6 inline-flex items-center gap-2 border-b border-cyan-300/60 pb-2 text-[10px] font-semibold tracking-[0.2em] uppercase text-cyan-200 hover:text-white transition-colors">
+              Explore the research <ArrowRight className="h-3 w-3" />
+            </Link>
           </div>
         </section>
 

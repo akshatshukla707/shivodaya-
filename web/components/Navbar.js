@@ -322,6 +322,7 @@ export default function Navbar() {
 
   const navLinks = [
     { name: "Vision", href: "/vision" },
+    { name: "Research", href: "/research" },
     { name: "Architecture", href: "/architecture" },
     { name: "Control Center", href: "/control-center" },
     { name: "Agency Registration", href: "/registration" },
